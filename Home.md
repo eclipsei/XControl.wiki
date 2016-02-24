@@ -4,3 +4,6 @@ TODO list:
 * Come up with a neat solution to allow dynamic changes to map controller buttons to keyboard/mouse inputs.
 * GUI
 * Additional features
+
+Dependencies:
+To compile the program you need to link "XINPUT9_1_0.lib".
